@@ -54,7 +54,7 @@ Select the plus (**+**) icon to add a source stage, for example a QA stage. The 
 
 Add one or more target stages, for example Demo or Production. Select the plus (**+**) icon again and fill in the required fields. Set **Source Stage** to the upstream stage, for example QA or Demo. Leave **Destination Stage** blank. Select **Create**.
 
-![image showing how to link stages](Media/link-stages.png)
+![The Create New Stage panel with the Source Stage set to the upstream stage](Media/create-target-stage.jpg)
 
 ### 4. Publish the Pipeline 
 
@@ -62,7 +62,10 @@ When all stages are configured, select the **Publish** icon to activate the pipe
 
 ![image showing the publish icon](Media/publish.png)
 
-After you publish the pipeline, you can view its publish and version history to see each published version of the pipeline and track changes over time.
+After you publish the pipeline, select the actions menu (**…**) in the pipeline toolbar to view its history:
+
+- **View Promotion History** — shows the promotions run in the pipeline.
+- **View Publish History** — lists each published version of the pipeline with the date it was published, the user who published it, and its status. Expand a version to see its **Event Logs**, which record each pipeline and stage action with its type, timestamp, action, and description.
 
 ### 5. Start Promoting Configurations 
 
@@ -103,15 +106,21 @@ i. Open the **Promotion Pipeline** interface.
 
 ii. Find the stage you want to promote from, typically the one with your validated or tested version.
 
-iii. Select the double arrow (**>>**) next to the source environment's version.
+iii. Select the double arrow (**>>**) on the source stage card. The tooltip reads *Update destinations from* followed by the stage name.
 
-iv. Review the affected stages in the confirmation dialog, then select **Confirm** to start the promotion. When the promotion finishes, the downstream stages run the same version as the source stage.
+![The Update destinations button on a source stage card](Media/version-promotion.png)
+
+iv. In the **Confirm Version Promotion** dialog, select **Update** to start the promotion. When the promotion finishes, the downstream stages run the same version as the source stage.
+
+> A downstream stage is not eligible for the update when its application is offline, already runs the same version as the source, or is running another task. If no downstream stage is eligible, the dialog says so and **Update** is unavailable.
+
+![The Confirm Version Promotion dialog when no downstream stage is eligible](Media/version-promotion-confirm.jpg)
 
 ## Adding an ephemeral environment to a pipeline
 
-When you add an ephemeral environment to a promotion pipeline, a prompt warns you that the environment is ephemeral and that continuing converts it to a regular environment. If you continue, Environment Operations Center adds the environment to the pipeline and removes its ephemeral (auto-delete) property.
+When you add an ephemeral environment to a promotion pipeline, a prompt warns you that the environment is ephemeral and that continuing converts it to a regular environment. If you select **Continue**, Environment Operations Center adds the environment to the pipeline and removes its ephemeral (auto-delete) property.
 
-> You cannot add an environment that is already in a pipeline through one of its applications. Remove it from the pipeline first.
+> You cannot add an environment that is already in a pipeline through one of its applications. Remove it from the pipeline first. To check which pipeline uses an application, hover over the pipeline icon next to the application name on the application's **Overview** tab.
 
 ![The Ephemeral Environment Detected warning alongside the Create New Stage panel](Media/13-pipeline-ephemeral.jpg)
 
