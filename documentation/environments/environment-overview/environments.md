@@ -13,7 +13,9 @@ The *Environments* screen lists all of your organization's environments that you
 
 Each infrastructure is tied to a cloud provider. To get started, see how to [create an environment](create-environments.md).
 
-Use the view toggle in the upper-right corner to switch between list view, which shows one environment per row, and grid view, which shows each environment as a card.
+Use the view toggle in the upper-right corner to switch between list view, which shows one environment per row, grid view, which shows each environment as a card, and **Application view**, which lists the applications from all of your environments in one list.
+
+To start, stop, restart, or delete several environments or applications at once, select their checkboxes and use the bulk actions menu. See [bulk actions](../../bulk-actions/bulk-actions.md).
 
 ### Filter and sort environments
 

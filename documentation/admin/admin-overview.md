@@ -29,6 +29,8 @@ A navigation bar is located at the top of the *Admin* home screen and is visible
 
 The *Users* tab allows you to manage all users within your Environment Operation Center instance. From here you can view a user's name, role, email address, status, last login time, and MFA status. Use the **filters** control to narrow the list, and select **New User** to add a user.
 
+To activate, deactivate, or delete several users at once, select their checkboxes and use the bulk actions menu. See [bulk actions](../bulk-actions/bulk-actions.md#users).
+
 For details on managing Environment Operation Center users, including their roles and permissions, see the [user management](user-management/create-user.md) guide.
 
 ### Roles
@@ -42,6 +44,8 @@ Environment Operations Center includes six default roles: **Tenant Admin**, **Te
 From the *Integrations* page you can manage your connections to external applications to send alerts and logs from Environment Operations Center. The *Integration* tab displays the integration "Name", indicating the integration's purpose, and the "Integration", indicating the external application the integration is connected to.
 
 Use the **View** toggle to switch between **Alerts** integrations and **Log** integrations, then select **New Integration** to add one.
+
+To delete several integrations at once, see [bulk actions](../bulk-actions/bulk-actions.md#integrations).
 
 For details on managing integrations, see the [managing integrations](integrations/manage-integrations.md) guide.
 
