@@ -31,6 +31,17 @@ The dropdown shows your name, email, the Environment Operations Center version, 
 
 For information on managing your account settings, see the [account settings](./account-settings/update-account.md) guide.
 
+Your color scheme choice is remembered across sessions.
+
+### What's New walkthroughs and release history
+
+Select the **What's new** icon (megaphone) in the top navigation bar to open the *What's New* screen. It has two tabs:
+
+- **Walkthroughs** — interactive, step-by-step tours of Environment Operations Center features. The tours for the newest features appear first; select **Show all walkthroughs** to list every tour, and use the search bar to find one by title or keyword. Select **Take the tour** on a card to start it. The tour opens the relevant screen and highlights each control in turn; select **Next** to continue or **Skip tour** to stop. The steps you see depend on your role and on the data in your tenant.
+- **Release history** — the release notes for each Environment Operations Center version, newest first.
+
+![The Walkthroughs tab of the What's New screen](Media/21-whats-new-walkthroughs.jpg)
+
 ### Notification center
 
 The bell icon in the top navigation bar opens the notification center, which has two tabs: **Alerts**, which shows alerts that are firing or fired recently, and **Notifications**. Select an alert to open its alerts page, and select **Mark as read** to remove it from the list. For more detail, see the [alerting](../environments/applications/alerting/alert-management-overview.md) guide.
@@ -97,13 +108,15 @@ The left navigation contains links to various screens, providing access to the f
 
 - Overview: This is the landing page of the Environment Operations Center. To navigate to the *Overview* screen, select either **Overview** or the Radiant Logic logo. 
 
-The navigation items are grouped under two headings: **Manage**, which contains Environments, Secure Data Connectors, and Promotion Pipelines, and **Observe**, which contains Dashboards, Logs, Alerts, and Reports. Overview sits above both groups and Admin sits at the bottom of the navigation.
+The navigation items are grouped under two headings: **Manage**, which contains Environments, Secure Data Connectors, Promotion Pipelines, and — when enabled for your tenant — DNS Routes, and **Observe**, which contains Dashboards, Logs, Alerts, and Reports. Overview sits above both groups and Admin sits at the bottom of the navigation.
 
 - Environments: The main *Environments* screen provides an overview of all the environments you have access to. Select **Environments** to navigate to the *Environments* overview. To learn more about the *Environments* section, see the [environments overview](../environments/environment-overview/environments.md) guide.
 
 - Secure data connectors: You can manage connections to on-premise data connectors in the *Secure Data Connectors* section. Select **Secure Data Connectors** to navigate to the *Secure Data Connectors* screen. For details on managing data connections, see the [secure data connectors](../secure-data-connector/configure-sdc-service.md) guide. This feature is currently available only in the Identity Data Management application.
 
 - Promotion Pipelines: The [configuration promotion pipeline](../promotion-pipelines/configuration-promotion.md) supports promotion of validated configurations across multiple Identity Data Management environments.
+
+- DNS Routes: When enabled for your tenant, [DNS routes](../dns-routes/dns-routes.md) route traffic for one DNS name to an application endpoint across environments, with policies such as failover and weighted routing.
 
 - Observe: The **Observe** group contains navigation items for [Dashboards](../dashboards/dashboards-overview.md), [Logs](../environments/applications/logging/application-logs.md), [Alerts](../environments/applications/alerting/alert-management-overview.md), and [Reports](../reporting/reporting-overview.md).
 

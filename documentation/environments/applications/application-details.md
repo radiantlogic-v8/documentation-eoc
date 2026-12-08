@@ -99,7 +99,7 @@ Use the **General** tab to turn **Logs** and **Monitoring** on or off for the ap
 
 ### Options
 
-The **Options** tab appears for Identity Data Platform applications and contains a toggle for each additional service available to the application, such as **AIDA**, **Portal API**, **MCP Server**, **Agentic AI**, and **Additional S3 Storage**. When a service is not enabled for your subscription, its option does not appear. See [additional services](applications-overview.md#additional-services-for-identity-data-platform).
+The **Options** tab appears for Identity Data Platform applications and contains a toggle for each additional service available to the application, such as **AIDA**, **Portal API**, **MCP Server**, **Agentic AI**, **Design Mode**, and **Additional S3 Storage**. When a service is not enabled for your subscription, its option does not appear. See [additional services](applications-overview.md#additional-services-for-identity-data-platform).
 
 ![The Options tab in Application Settings](images/18-app-settings-options.png)
 

@@ -22,6 +22,8 @@
       - [Backup overview](../environments/applications/backup-and-restore/backup-restore-overview.md)
       - [Create a backup](../environments/applications/backup-and-restore/create-backup.md)
       - [Schedule automated backups](../environments/applications/backup-and-restore/schedule-backup.md)
+- [DNS routes](#)
+  - [DNS routes](../dns-routes/dns-routes.md)
 - [Logging](#)
   - [Application logs](../environments/applications/logging/application-logs.md)
 - [Reporting](#)
