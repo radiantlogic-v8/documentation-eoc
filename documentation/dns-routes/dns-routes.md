@@ -120,7 +120,7 @@ Open the **Options** (**...**) menu on a route group to:
 
 Each environment row inside a route group also has an **Options** (**...**) menu with **Disable** or **Enable**. If you have access to only some of a route's environments, the group-level option is disabled; manage the individual environment endpoints instead.
 
-To enable, disable, or delete several routes at once, see [bulk actions](../bulk-actions/bulk-actions.md#dns-routes).
+You can also perform bulk actions on several routes at once. Switch the *DNS Routes* screen to list view, select the checkboxes of the routes you want to change, then select the selected count in the header to open the bulk actions menu. Choose **Enable DNS routes**, **Disable DNS routes**, or **Delete DNS routes**. Deleting routes requires a typed confirmation and cannot be undone.
 
 ### Take an environment offline
 

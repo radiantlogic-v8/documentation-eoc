@@ -15,7 +15,8 @@ Each infrastructure is tied to a cloud provider. To get started, see how to [cre
 
 Use the view toggle in the upper-right corner to switch between list view, which shows one environment per row, grid view, which shows each environment as a card, and **Application view**, which lists the applications from all of your environments in one list.
 
-To start, stop, restart, or delete several environments or applications at once, select their checkboxes and use the bulk actions menu. See [bulk actions](../../bulk-actions/bulk-actions.md).
+You can also perform bulk actions on several environments or applications at once. Select the checkbox next to each application or environment and perform the desired action. 
+For environments, you can start, stop, or restart all of their applications, delete the environments, or set when ephemeral environments expire. To act on applications from several environments, switch to **Application view** first; you can then start, stop, restart, or delete the selected applications, or apply a start and stop schedule to all of them. Deleting requires a typed confirmation and cannot be undone. When the action finishes, the results show which items succeeded, were skipped, or failed.
 
 ### Filter and sort environments
 
