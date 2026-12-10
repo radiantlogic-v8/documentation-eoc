@@ -18,6 +18,10 @@ description: Environment Operations Center Release Notes
 
 - [Secure Data Connector Client](#)
   - [December 2024](sdc-1-1-0.md)
+  - [February 2025](sdc-1-2-0.md)
   - [May 2025](sdc-1-2-1.md)
+  - [October 2025](sdc-1-2-2.md)
   - [May 2026](sdc-1-2-3.md)
+  - [October 2026](sdc-1-3-0.md)
+  - [December 2026](sdc-1-4-0.md)
 
