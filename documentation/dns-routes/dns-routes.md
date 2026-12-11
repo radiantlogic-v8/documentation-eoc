@@ -43,7 +43,7 @@ Select **+ New DNS Route** to open the *Create DNS Route* drawer. The drawer wal
 
 ### Step 1: Choose routing policy
 
-Select how Environment Operations Center routes traffic for the DNS name. Policies that are not yet available for your tenant are greyed out.
+Select how Environment Operations Center routes traffic for the DNS name.
 
 ![Step 1 of the Create DNS Route drawer, showing the routing policies](images/dns-route-step1-routing-policy.png)
 
