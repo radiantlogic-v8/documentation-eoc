@@ -24,4 +24,6 @@ description: Environment Operations Center Release Notes
   - [May 2026](sdc-1-2-3.md)
   - [October 2026](sdc-1-3-0.md)
   - [December 2026](sdc-1-4-0.md)
+  - [January 2027](sdc-1-4-1.md)
+
 
